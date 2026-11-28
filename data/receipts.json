@@ -1,0 +1,23 @@
+[
+  {
+    "merchant": "Amazon",
+    "date": "2026-11-24",
+    "amount": 2499,
+    "category": "Electronics",
+    "notes": "Sample receipt: keyboard"
+  },
+  {
+    "merchant": "Dominos",
+    "date": "2026-11-22",
+    "amount": 599,
+    "category": "Food",
+    "notes": "Sample receipt: team lunch"
+  },
+  {
+    "merchant": "Uber",
+    "date": "2026-11-20",
+    "amount": 420,
+    "category": "Travel",
+    "notes": "Sample receipt: cab fare"
+  }
+]
